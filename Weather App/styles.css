@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F9F2;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.weatherForm {
+    margin: 20px;
+}
+
+.cityInput {
+    padding: 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    border: 2px solid rgb(189, 178, 178);
+    border-radius: 10px;
+    margin: 10px;
+    width: 300px;
+    color: rgb(169, 161, 161);
+}
+
+.cityInput:focus {
+    border-color: #898AC4;; 
+    outline: none;
+    box-shadow: 0 0 5px #898AC4;; 
+}
+
+
+button[type="submit"] {
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 2rem;
+    background-color: #898AC4;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #9394d5;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(180deg, rgb(140, 140, 236), rgb(246, 172, 241));
+    padding: 50px;
+    box-shadow: 2px 2px 5px rgb(189, 178, 178);
+    min-width: 350px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 3.5rem;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 1.5rem;
+    margin: 5px 0;
+}
+
+.cityDisplay, .tempDisplay {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin: 5px 0;
+    color: rgb(251, 238, 238);
+    margin-bottom: 25px;
+}
+
+.humidityDisplay {
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #F5F0CD;
+}
+
+.descDisplay {
+    font-style: italic;
+    font-weight: bold;
+    font-size: 2rem;
+    color: #F5F0CD;
+}
+
+.weatherEmoji {
+    margin: 0;
+    font-size: 7.5rem;
+}
+
+.errorDisplay {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #F5F0CD;
+}
+
+.thunderstorm {
+    background: linear-gradient(to bottom right, #4e54c8, #8f94fb); /* purple-ish stormy */
+}
+
+.rainy {
+    background: linear-gradient(to bottom right, #656be3, #a5c5d9); /* blue-gray rain */
+}
+
+.snowy {
+    background: linear-gradient(to bottom right, #e0f7fa, #ffffff); /* light snow colors */
+}
+
+.foggy {
+    background: linear-gradient(to bottom right, #757f9a, #d7dde8); /* grayish fog */
+}
+
+.sunny {
+    background: linear-gradient(to bottom right, #fae9bf, #edc249); /* bright yellow */
+}
+
+.cloudy {
+    background: linear-gradient(to bottom right, #bdc3c7, #587491); /* gray clouds */
+}
+
+.default-bg {
+    background: linear-gradient(180deg, rgb(140, 140, 236), rgb(246, 172, 241)); /* fallback */
+}
